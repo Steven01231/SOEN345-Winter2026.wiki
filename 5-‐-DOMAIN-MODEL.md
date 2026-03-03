@@ -5,7 +5,7 @@
 
 # Class Diagram
 <p align="center">
-<img src="https://github.com/user-attachments/assets/a6e3ba0d-325e-4371-8041-55f54918edd8" width="900" alt="Domain Model" />
+<img src="https://github.com/user-attachments/assets/a0608a8b-b1a7-4aa8-bc5f-fe64b7beb990" width="900" alt="Domain Model" />
 </p>
 
 # Context Diagram
