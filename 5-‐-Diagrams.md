@@ -19,3 +19,9 @@
 <p align="center">
 <img width="900" alt="SD User Registration" src="https://github.com/user-attachments/assets/491b2b2b-3423-4675-b23a-db6154cf226e" />
 </p>
+
+# ER Diagram
+<p align="center">
+<img width="720" height="636" alt="mermaid-diagram_1774818479" src="https://github.com/user-attachments/assets/eb0d2714-75ba-4f33-b6f9-b07f03cf1464" />
+</p>
+
