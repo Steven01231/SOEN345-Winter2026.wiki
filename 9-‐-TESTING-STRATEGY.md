@@ -256,7 +256,8 @@ push to `master`. SonarCloud is configured to analyse `src/main` only (UI
 tests are excluded for the same reason as above) and enforces the default
 "Sonar Way" quality gate on new code.
 
-*Screenshot evidence: SonarCloud quality gate passing (to be inserted).*
+*Screenshot evidence: SonarCloud quality gate passing.*
+<img width="1614" height="869" alt="Screenshot 2026-04-13 at 7 50 15 PM" src="https://github.com/user-attachments/assets/ccc60983-e318-4b4e-879b-327cde304536" />
 
 ---
 
