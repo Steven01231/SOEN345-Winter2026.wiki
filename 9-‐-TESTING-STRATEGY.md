@@ -59,3 +59,9 @@ verifies the **email** path because:
 - SMS requires a physical Android device with an active SIM card; it cannot be exercised
   automatically on the emulator. The attached GIF on #125 was recorded on the emulator and
   shows the email path; a manual verification on a real device covers the SMS path.
+
+### Screenshots of the email confirmation
+<img width="1666" height="871" alt="Screenshot 2026-04-13 at 5 23 06 PM" src="https://github.com/user-attachments/assets/e7a89fea-e1c7-48c0-ada7-5814822fe634" />
+
+
+
