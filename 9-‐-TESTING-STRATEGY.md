@@ -190,7 +190,9 @@ Raw throughput is delegated to Firestore, which auto-scales reads and writes
 independently of the client, so the meaningful project-level guarantee is the
 no-oversell / no-double-book invariant that the suite above asserts.
 
-*Screenshot evidence: `ReservationConcurrencyTest` passing locally (to be inserted).*
+*Screenshot evidence: `ReservationConcurrencyTest` passing locally
+<img width="1849" height="1030" alt="Screenshot 2026-04-13 at 6 13 53 PM" src="https://github.com/user-attachments/assets/c6d560ea-ea10-46de-9e86-727c25e4fe3a" />
+ .*
 
 ### NFR (b) — Cloud-based system with high availability
 
