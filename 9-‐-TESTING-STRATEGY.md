@@ -37,7 +37,7 @@ and has a demo GIF attached as a comment on its tracking issue.
 |----|-------------|----------------|--------------------------------|
 | AC01 | Register via email or phone | `AC01_CustomerRegisterTest.kt` | [#121](https://github.com/Steven01231/SOEN345-Winter2026/issues/121) |
 | AC02 | View a list of available events | `AC02_CustomerViewEventsTest.kt` | [#122](https://github.com/Steven01231/SOEN345-Winter2026/issues/122) |
-| AC03 | Search and filter events by category, keyword (date/location pickers not yet in UI) | `AC03_CustomerSearchFilterTest.kt` | [#123](https://github.com/Steven01231/SOEN345-Winter2026/issues/123) |
+| AC03 | Search and filter events by category, keyword | `AC03_CustomerSearchFilterTest.kt` | [#123](https://github.com/Steven01231/SOEN345-Winter2026/issues/123) |
 | AC04 | Cancel a reservation | `AC04_CustomerCancelReservationTest.kt` | [#124](https://github.com/Steven01231/SOEN345-Winter2026/issues/124) |
 | AC05 | Receive confirmation by email (SMS path also works but requires a real device with a SIM card) | `AC05_CustomerEmailConfirmationTest.kt` | [#125](https://github.com/Steven01231/SOEN345-Winter2026/issues/125) |
 
@@ -61,7 +61,8 @@ verifies the **email** path because:
   shows the email path; a manual verification on a real device covers the SMS path.
 
 ### Screenshots of the email confirmation
-<img width="1666" height="871" alt="Screenshot 2026-04-13 at 5 23 06 PM" src="https://github.com/user-attachments/assets/e7a89fea-e1c7-48c0-ada7-5814822fe634" />
 
+
+<img width="1849" height="459" alt="Screenshot 2026-04-13 at 5 45 56 PM" src="https://github.com/user-attachments/assets/de94b996-47d2-4ca6-a65f-5d167d09b88f" />
 
 
