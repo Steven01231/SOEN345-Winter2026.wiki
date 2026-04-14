@@ -21,7 +21,6 @@
 </p>
 
 # ER Diagram
-<p align="center">
-<img width="720" height="636" alt="mermaid-diagram_1774818479" src="https://github.com/user-attachments/assets/eb0d2714-75ba-4f33-b6f9-b07f03cf1464" />
-</p>
+<img width="976" height="785" alt="Screenshot 2026-04-13 at 9 50 01 PM" src="https://github.com/user-attachments/assets/18074244-0cb1-4cc7-b7f4-d2d6fc5896e8" />
+
 
